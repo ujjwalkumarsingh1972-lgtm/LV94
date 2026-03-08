@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>LV94 - PUJA AI</title>
+
+<style>
+body{
+background:black;
+color:white;
+font-family:Arial;
+text-align:center;
+}
+
+#chat{
+background:#222;
+width:300px;
+margin:auto;
+padding:20px;
+border-radius:10px;
+}
+
+input{
+padding:8px;
+width:70%;
+}
+
+button{
+padding:8px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>LV94 ❤️ PUJA AI</h2>
+
+<div id="chat">
+
+<p id="reply">Hi, main PUJA hoon 😊 tum kaise ho?</p>
+
+<input id="msg" placeholder="Message karo">
+<button onclick="send()">Send</button>
+
+</div>
+
+<script>
+
+function speak(text){
+
+let speech = new SpeechSynthesisUtterance(text);
+speech.lang="hi-IN";
+speechSynthesis.speak(speech);
+
+}
+
+function send(){
+
+let msg=document.getElementById("msg").value;
+
+let reply="Main tumhari baat sun rahi hoon 😊";
+
+document.getElementById("reply").innerText="PUJA: "+reply;
+
+speak(reply);
+
+}
+
+</script>
+
+</body>
+
+</html>
